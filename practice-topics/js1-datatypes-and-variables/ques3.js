@@ -8,4 +8,4 @@
 At the end, write two lines in a comment: which is better, == or ===, and why? 
 ans is becase its check datatype also */
 
-console.log("5"===5)
+console.log("5"===5);
