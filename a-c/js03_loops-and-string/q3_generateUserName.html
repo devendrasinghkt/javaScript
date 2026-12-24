@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>user name</title>
+</head>
+<body>
+  <script>
+    // 1st Way
+
+    // let fullName = prompt("Enter the full Name");
+    // console.log(fullName);
+
+    // let newName = fullName.replaceAll(" ","");   // It is used to remove space b/w words
+
+    // let userName = `@${newName}${newName.length}`
+
+    // console.log(userName);
+
+
+    // 2nd Way
+
+    let fullName = prompt("Enter the full Name");
+    console.log(fullName);
+
+    let newName = fullName.replaceAll(" ","");   // It is used to remove space b/w words
+
+    let char = '@';
+
+    let joinStrings = char.concat(newName);
+  
+
+    let userName = `${joinStrings}${newName.length}`
+
+    console.log(userName);
+  </script>
+</body>
+</html>
