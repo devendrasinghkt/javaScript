@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>calculate sum and product</title>
+</head>
+<body>
+  <script>
+    let userInput = prompt('Enter the no.');
+    let arr = [];
+    for(let i =1;i<=userInput;i++){
+      arr.push(i);        //you also write arr[i-1] = i;
+    }
+    console.log(arr);
+
+    // find sum of all no. using reduce
+    let sum = arr.reduce((prev,curr)=>{
+      return prev+curr
+    });
+    console.log(sum);
+    
+    // find product of all no. using reduce
+    let sum2 = arr.reduce((prev,curr)=>{
+      return prev*curr
+    });
+    console.log(sum2);
+  </script>
+</body>
+</html>
