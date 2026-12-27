@@ -24,7 +24,20 @@
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum ipsa libero sit distinctio dignissimos.</p>
     <button class="heading-class">click me!</button>
     <button id="my-id">button</button>
+
     <script>
+        // basic window obj IMPORTANT
+    // console.dir(window.document);
+    // // you also access directly
+    // console.dir(document);
+
+    // console.dir(document.body);
+    // console.log(document.body);
+
+    console.dir(window.document.body.childNodes[1])
+    console.dir(window.document.body.childNodes[1].style.backgroundColor="green")
+    
+    // accessing elements
     let heading = document.getElementById("heading")
     console.dir(heading)
 
