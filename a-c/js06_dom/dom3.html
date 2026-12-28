@@ -15,15 +15,16 @@
     </style>
 </head>
 <body>
-    <div id="box" name="jsdiv" style="background-color: red;">This is a div</div>
+    <div id="box" name="jsDiv" style="background-color: red;">This is a div</div>
     <p class="para">This is a simple paragrph</p>
     <script>
         //get Attributes
         let div = document.querySelector('div')
         console.log(div)  
         
-       let id =  div.getAttribute("id")
-       console.log(id)
+       let nameOfAttribute =  div.getAttribute("id")
+       console.log(nameOfAttribute)
+       
        let name =  div.getAttribute("name")
        console.log(name)
 
