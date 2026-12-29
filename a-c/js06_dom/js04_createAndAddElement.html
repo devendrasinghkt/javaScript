@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #box{
+      height: 250px;
+      width: 100px;
+      background-color: dodgerblue;
+      color: white;
+      border: 1px solid black;
+    }
+  </style>
+</head>
+<body>
+  <div id="box" name="jsDiv">This is a div
+    <ul>List
+        <li>item1</li>
+        <li>item2</li>
+        <li>item3</li>
+      </ul>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. At, doloremque!</p>
+    </div>
+  <script>
+    let newButton = document.createElement('button');
+    console.dir(newButton);
+    newButton.innerText = 'Click me';
+
+    // add method 
+
+
+    let divEle = document.querySelector('div'); 
+    // divEle.append(newButton); //append method
+    divEle.prepend(newButton);   //prepend method
+    divEle.before(newButton);   //before method
+    divEle.after(newButton);    //after method
+
+    let heading = document.createElement('h1'); //create element
+    heading.innerText = 'This is heading'
+    let bodyEle = document.querySelector('body'); //access element
+    bodyEle.prepend(heading);
+    
+    let para = document.querySelector('p');
+    para.remove();
+    
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>q4</title>
+  <style>
+    .old-class{
+      background-color: aquamarine;
+    }
+    .new-class{
+      
+      color: brown;
+    }
+  </style>
+</head>
+<body>
+  <p class="old-class">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, aut?</p>
+
+  <script>
+    let paragraph = document.querySelector('p');
+    let attribute = paragraph.getAttribute('class');
+    let newAttrName = paragraph.setAttribute('attribute','new-Class')
+    console.log(newAttrName);
+    paragraph.classList.add('new-class'); //using class list you add two class at a time 
+    
+
+    
+
+  </script>
+</body>
+</html>
